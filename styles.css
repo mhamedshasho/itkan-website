@@ -198,3 +198,16 @@ img.is-loaded{animation:none;background:#eeefec}
  .float-wa{width:48px;height:48px;left:14px;bottom:14px}
 }
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+
+/* Refinements: remove decorative frame and distracting motion */
+.story-visual{padding:0}
+.story-visual:after{display:none!important;content:none!important}
+.ticker-track{width:100%;animation:none!important;justify-content:center;transform:none!important}
+.ticker-track span:nth-child(2){display:none}
+.ticker-track span{white-space:normal;text-align:center;justify-content:center;flex-wrap:wrap}
+img[loading="lazy"]{animation:none!important;opacity:1;background:#e9e9e6}
+img.is-loaded{animation:none!important}
+.hero-photo img,.product-image img,.gallery-item img{transition:none!important}
+.hero-photo:hover img,.product:hover .product-image img,.gallery-item:hover img{transform:none!important}
+*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
