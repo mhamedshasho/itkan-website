@@ -253,3 +253,43 @@ blockquote{quotes:"“" "”" "‘" "’";padding-inline-start:1.2em;position:re
 blockquote:before{content:open-quote;position:absolute;inset-inline-start:0;top:-.2em;color:var(--color-accent);font-size:1.5em}
 blockquote p{hanging-punctuation:first last}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important}}
+
+
+/* 60 / 30 / 10 color distribution
+   60% Base: warm off-white page canvas
+   30% Secondary: soft neutral surfaces and cards
+   10% Accent: Itkan purple for actions and emphasis
+   Ink is reserved for readable typography and icons.
+*/
+:root{
+  --color-base:#f7f5f2;
+  --color-secondary:#e9e5e1;
+  --color-secondary-surface:#fffdfb;
+  --color-accent:#7044a5;
+  --color-ink:#26222a;
+  --color-muted:#625d65;
+  --color-line:#e4dedf;
+  --color-paper:var(--color-base);
+  --color-surface:var(--color-secondary-surface);
+  --shadow:0 12px 30px rgba(112,68,165,.10);
+}
+body{background:var(--color-base);color:var(--color-ink)}
+header,.product,.contact-card,.modal-box,.service-strip{background:var(--color-secondary-surface)}
+.services,.products{background:var(--color-secondary)}
+.story,.process{background:var(--color-base)}
+.gallery{background:#eeeae6}
+.hero{background:linear-gradient(180deg,var(--color-base) 0%,#f1edf3 100%)}
+.ticker{background:var(--color-secondary);color:var(--color-ink)}
+.ticker-track i{color:var(--color-accent)}
+.contact{background:var(--color-secondary);color:var(--color-ink)}
+.contact .eyebrow{color:var(--color-accent)}
+.contact-copy>p{color:var(--color-muted)}
+.contact-item{border-color:rgba(38,34,42,.12)}
+.contact-item i{color:var(--color-accent)}
+.contact-item small{color:var(--color-muted)}
+footer{background:var(--color-secondary);color:var(--color-ink);border-top:1px solid var(--color-line)}
+.socials a:hover{color:var(--color-accent)}
+.btn{background:var(--color-accent);border-color:var(--color-accent)}
+.btn-secondary,.filter{background:var(--color-secondary-surface)}
+.filter.active,.filter:hover{background:var(--color-ink);border-color:var(--color-ink)}
+.proof-mark,.service-icon{background:var(--color-secondary);color:var(--color-accent)}
